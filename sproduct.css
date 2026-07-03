@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica', 'Arial', sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #333;
+    overflow-x: hidden;
+}
+
+.container-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.cabecalho-topo {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.container-logo {
+    display: flex;
+    align-items: center;
+}
+
+.caixa-logo {
+    width: 60px;
+    height: 60px;
+    background-color: #f5e6d3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nome-marca {
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 15px;
+    letter-spacing: 1px;
+}
+
+.icones-cabecalho {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    gap: 20px;
+}
+
+.barra-navegacao {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-content: center;
+    gap: 120px;
+    padding: 30px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.link-nav {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.link-nav.ativo {
+    color: #c47b4d;
+}
+
+main {
+    display: grid;
+    gap: 40px;
+    padding-top: 40px;
+}
+
+.secao-produto-topo {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+}
+
+.galeria-produto {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.galeria-produto img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.info-compra {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.nome-produto {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.preco-produto {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.variante-produto {
+    font-size: 14px;
+    color: #666;
+}
+
+.seletor-cor {
+    border: 1px solid #333;
+    padding: 2px;
+    width: fit-content;
+}
+
+.status-estoque {
+    font-size: 12px;
+    color: #888;
+    margin-top: 10px;
+}
+
+.caixa-selecao-tamanho {
+    margin-top: 10px;
+}
+
+.seletor-tamanho {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    appearance: none;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>') no-repeat right 15px center;
+}
+
+.botao-adicionar-carrinho {
+    background-color: #c45a1d;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.secao-detalhe-zoom img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.secao-descricao-detalhada {
+    background-color: #fdfaf5;
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    padding: 60px 0;
+}
+
+.caixa-descricao {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.etiqueta-consciente {
+    color: #e74c3c;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.texto-descricao {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.especificacoes-produto {
+    font-size: 12px;
+    color: #888;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.rodape-principal {
+    background-color: #2a1b12;
+    color: #fff;
+    padding: 60px 0;
+    margin-top: 50px;
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+
+.grade-rodape {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.secao-logo-rodape {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.caixa-logo-rodape {
+    width: 120px;
+    height: 60px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icones-sociais {
+    display: flex;
+    gap: 15px;
+}
+
+.coluna-rodape h4 {
+    font-size: 16px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.links-rodape {
+    list-style: none;
+}
+
+.links-rodape li {
+    margin-bottom: 10px;
+}
+
+.links-rodape a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.links-rodape a:hover {
+    color: #fff;
+}

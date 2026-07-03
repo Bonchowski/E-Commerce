@@ -1,0 +1,313 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica', 'Arial', sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #333;
+    overflow-x: hidden;
+}
+
+.container-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.cabecalho-topo {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.container-logo {
+    display: flex;
+    align-items: center;
+}
+
+.caixa-logo {
+    width: 60px;
+    height: 60px;
+    background-color: #f5e6d3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nome-marca {
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 15px;
+    letter-spacing: 1px;
+}
+
+.icones-cabecalho {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    gap: 20px;
+}
+
+.barra-navegacao {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-content: center;
+    gap: 120px;
+    padding: 30px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.link-nav {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.link-nav.ativo {
+    color: #c47b4d;
+}
+
+main {
+    padding: 60px 0;
+}
+
+.cabecalho-contato {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.titulo-contato {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.subtitulo-contato {
+    color: #888;
+    font-size: 14px;
+}
+
+.secao-formulario-contato {
+    background-color: #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.grade-contato {
+    display: grid;
+    grid-template-columns: 400px 1fr;
+}
+
+.painel-info-contato {
+    background-color: #f5e6d3;
+    padding: 40px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.titulo-info {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.texto-info {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 40px;
+}
+
+.lista-contatos {
+    display: grid;
+    gap: 30px;
+}
+
+.item-contato {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 14px;
+}
+
+.icones-sociais-contato {
+    display: flex;
+    gap: 15px;
+    z-index: 2;
+}
+
+.elementos-decorativos {
+    position: absolute;
+    bottom: -50px;
+    right: -50px;
+}
+
+.circulo-decorativo-1 {
+    width: 200px;
+    height: 200px;
+    background-color: #c45a1d;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    z-index: 1;
+}
+
+.circulo-decorativo-2 {
+    width: 150px;
+    height: 150px;
+    background-color: #d48c5c;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 50px;
+    right: 50px;
+    opacity: 0.5;
+    z-index: 1;
+}
+
+.painel-formulario {
+    padding: 50px;
+}
+
+.formulario-contato {
+    display: grid;
+    gap: 30px;
+}
+
+.linha-formulario {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.grupo-input {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.grupo-input label {
+    font-size: 12px;
+    font-weight: bold;
+    color: #333;
+}
+
+.grupo-input input {
+    border: none;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+    font-size: 14px;
+    outline: none;
+}
+
+.secao-assunto {
+    margin-top: 10px;
+}
+
+.titulo-assunto {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.grade-opcoes-assunto {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.opcao-radio {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.container-botao {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.botao-enviar {
+    background-color: #c45a1d;
+    color: #fff;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.rodape-principal {
+    background-color: #2a1b12;
+    color: #fff;
+    padding: 60px 0;
+    margin-top: 50px;
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+
+.grade-rodape {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.secao-logo-rodape {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.caixa-logo-rodape {
+    width: 120px;
+    height: 60px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icones-sociais {
+    display: flex;
+    gap: 15px;
+}
+
+.coluna-rodape h4 {
+    font-size: 16px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.links-rodape {
+    list-style: none;
+}
+
+.links-rodape li {
+    margin-bottom: 10px;
+}
+
+.links-rodape a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.links-rodape a:hover {
+    color: #fff;
+}

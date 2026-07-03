@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica', 'Arial', sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #333;
+    overflow-x: hidden;
+}
+
+.container-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.cabecalho-topo {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.container-logo {
+    display: flex;
+    align-items: center;
+}
+
+.caixa-logo {
+    width: 60px;
+    height: 60px;
+    background-color: #f5e6d3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nome-marca {
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 15px;
+    letter-spacing: 1px;
+}
+
+.icones-cabecalho {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    gap: 20px;
+}
+
+.barra-navegacao {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-content: center;
+    gap: 120px;
+    padding: 30px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.link-nav {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.principal-produtos {
+    padding: 40px 0;
+}
+
+.area-conteudo {
+    width: 100%;
+}
+
+.cabecalho-busca-topo {
+    margin-bottom: 30px;
+}
+
+.titulo-velvet {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.contador-itens {
+    margin-bottom: 20px;
+    font-size: 12px;
+    color: #bbb;
+}
+
+.grade-produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.item-produto {
+    margin-bottom: 30px;
+}
+
+.imagem-produto {
+    background-color: #f5f5f5;
+    margin-bottom: 15px;
+}
+
+.imagem-produto img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.nome {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.pontos-cor {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.ponto {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.preco {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.rodape-principal {
+    background-color: #2a1b12;
+    color: #fff;
+    padding: 60px 0;
+    margin-top: 50px;
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+
+.grade-rodape {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.secao-logo-rodape {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.caixa-logo-rodape {
+    width: 120px;
+    height: 60px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icones-sociais {
+    display: flex;
+    gap: 15px;
+}
+
+.coluna-rodape h4 {
+    font-size: 16px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.links-rodape {
+    list-style: none;
+}
+
+.links-rodape li {
+    margin-bottom: 10px;
+}
+
+.links-rodape a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.links-rodape a:hover {
+    color: #fff;
+}
